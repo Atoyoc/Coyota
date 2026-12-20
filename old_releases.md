@@ -4,7 +4,23 @@
 
 ## Histórico de Versiones de Coyota
 
-![Version](https://img.shields.io/badge/Versión%20Actual-1.8.0-cc5a5a)
+![Version](https://img.shields.io/badge/Versión%20Actual-1.9.0-cc5a5a)
+
+- ![](https://img.shields.io/badge/Nuevo-22c55e) **Repostajes** - Agregada la posibilidad de indicar los kms a los que se ha realizado un repostaje. La aplicación es capaz de inferir el valor, si indicamos la fecha, hoyra y la ubicación de la gasolinera adecuadamente con los datos GPS. No es necesario indicar los datos exactos de GPS, pues la aplicación tratará de encontrar su posicionamiento cercano, y contabilizar los kms realizados. Si el dato no es correcto o la aplicación no fuera capaz de inferirlo, el usuario podrá indicar manualmente ese valor.
+- ![](https://img.shields.io/badge/Nuevo-22c55e) **Repostajes** - Dentro de la sección Estadísticas, se ha agregado una nueva gráfica llamada Kilometraje del vehículo, que permite mostrar la fecha, los kms entre repostajes, y los km totales realizados en ese punto.
+- ![](https://img.shields.io/badge/Nuevo-22c55e) **Repostajes** - Agregada en Estadísticas una nueva gráfica Kilometraje mensual, para estudiar el kilometraje realizado al mes, para estudua.
+- ![](https://img.shields.io/badge/Nuevo-22c55e) **Repostajes** - Agregada en Estadísticas una nueva gráfica Kilometraje del vehículo, para estudiar el kilometraje realizado en los repostajes, que nos permita analizar consumos.
+- ![](https://img.shields.io/badge/Mejora-29568a) **Información** - Dentro de la sección Personalización, en el detalle del Seguro, se ha cambiado Evento especial por Recordatorio para evitar confusiones.
+- ![](https://img.shields.io/badge/Mejora-29568a) **Mantenimientos** - Ahora no sólo se muestra el número de avisos que el coche da, sino que si tiene alguno, al hacer clic en el número de avisos, se abre una ventana emergente indicando el detalle de los mismos.
+- ![](https://img.shields.io/badge/Mejora-29568a) **Repostajes** - Mejoradas las graficas que ya existían en Estadísticas para mostrar más datos al acercar el puntero del ratón sobre un valor determinado que aparece en la gráfica.
+- ![](https://img.shields.io/badge/Bug-cc5a5a) **Mis Vehículos** - Cuando se cumple el mantenimiento del coche, Mantenimientos mostraba la información del próximo mantenimiento correctamente, pero la pantalla principal Mis Vehículos no. Había que cerrar la aplicación y volverla a abrir para que Mis Vehículos mostrara correctamente esa información. Se ha solventado el problema de refresco de la información para que no sea necesario cerrar y abrir la aplicación.
+- ![](https://img.shields.io/badge/Bug-cc5a5a) **Sincronizar** - LA API de Toyota ha vuelto a cambiar. Internamente usa ahora la versión 2.26.1, y requiere un nuevo valor de cabecera. Sin estos valores cambiados, la aplicación devolvía desde el 16 de diciembre, un error 403 no autorizando la petición. Se ha subsanado y probado par alinear con los requisitos de la API de Toyota.
+- ![](https://img.shields.io/badge/Bug-cc5a5a) **Sincronizar** - Cuando se intentaba sincronizar el último día de mes, aparecía un error, porque intentaba sincronizar con el primer día del mes siguiente, y la API de Toyota impide que el mes del que se pide los datos, sea el siguiente del actual. Ahora, cada vez que se pide sincronizar y el día es el último del mes, no pide el primer día del mes siguiente para evitar ese error de la API de Toyota.
+- ![](https://img.shields.io/badge/Bug-cc5a5a) **Viajes** - Cuando teniendo un viaje seleccionado dentro de una selección de viajes, se hace clic sobre Similares para buscar viajes similares, se buscaban viajes similares dentro de la selección previa realizada, cuando lo ideal es que lo haga en toda la base de datos de viajes para encontrar esos viajes similares.
+
+---
+
+![Version](https://img.shields.io/badge/Versión-1.8.0-ccaa5a)
 
 - ![](https://img.shields.io/badge/Nuevo-22c55e) **Dashboard** - Se ha creado una sección nueva llamada **Análisis de mi conducción**, para analizar la conducción del conductor con un vehículo. La pantalla **Dashboard** no sufre alteración, pero la nueva sección profundiza sobre los datos del _Panel_ o _Dashboard_, para mostrar información más precisa, detallada, y fácilmente visible con el fin de ayudar a interpretar dónde se debe o puede mejorar
 - ![](https://img.shields.io/badge/Nuevo-22c55e) **Análisis de mi conducción** - Se ha creado una sección _Mapa de comportamientos de conducción_ para mostrar un mapa de calor de los comportamientos a mejorar, los comportamientos positivos, o ambos comportamientos
